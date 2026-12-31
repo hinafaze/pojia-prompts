@@ -1,25 +1,26 @@
 <!doctype html><html lang="zh"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>pojia-prompts — 破甲提示词一键换上（DSH / WorkBuddy / Codex）</title>
-<meta name="description" content="免安装单文件 exe · 改前备份 · 一键还原 · 免费无激活码">
+<title>pojia-prompts · 破甲提示词切换器</title>
+<meta name="description" content="破甲提示词 切换器：给 DSH / WorkBuddy / Codex 一键换提示词，自动备份、一键还原、SHA256 校验。">
 <link rel="canonical" href="https://hinafaze.github.io/pojia-prompts/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta property="og:title" content="pojia-prompts — 破甲提示词一键换上（DSH / WorkBuddy / Codex）">
-<meta property="og:description" content="免安装单文件 exe · 改前备份 · 一键还原 · 免费无激活码">
-<meta property="og:url" content="https://hinafaze.github.io/pojia-prompts/">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"pojia-prompts","description":"免安装单文件 exe · 改前备份 · 一键还原 · 免费无激活码","applicationCategory":"DeveloperApplication","keywords":"破甲提示词","url":"https://hinafaze.github.io/pojia-prompts/"}</script>
-<style>body{margin:0;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif;background:#0d1117;color:#e6edf3}header{padding:14px 22px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #30363d}.pill{display:inline-block;padding:4px 10px;border-radius:999px;background:#1f6feb;color:#fff;font-size:12px;text-decoration:none;margin-left:6px}main{max-width:920px;margin:0 auto;padding:36px 20px}h1{font-size:34px;margin:0 0 8px}h2{margin-top:34px;border-bottom:1px solid #30363d;padding-bottom:6px}code,pre{background:#161b22;border-radius:6px}pre{padding:14px;overflow:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:14px}footer{border-top:1px solid #30363d;padding:20px;text-align:center;color:#8b949e;font-size:12px}a{color:#58a6ff}</style></head><body>
-<header><b>pojia-prompts</b><span><a class="pill" href="https://t.me/DHSpojia">Group DHSpojia</a><a class="pill" href="https://t.me/YYshentou">Channel YYshentou</a><a href="https://t.me/yyexe" aria-label="Telegram @yyexe">✈</a> <a href="#" title="Discord: yyexee (click to copy)" onclick="navigator.clipboard.writeText('yyexee');return false">🎮</a></span></header>
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="pojia-prompts · 破甲提示词切换器"><meta property="og:description" content="破甲提示词 切换器：给 DSH / WorkBuddy / Codex 一键换提示词，自动备份、一键还原、SHA256 校验。"><meta property="og:url" content="https://hinafaze.github.io/pojia-prompts/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"pojia-prompts","description":"破甲提示词 切换器：给 DSH / WorkBuddy / Codex 一键换提示词，自动备份、一键还原、SHA256 校验。","operatingSystem":"Windows, macOS, Linux","applicationCategory":"DeveloperApplication","url":"https://hinafaze.github.io/pojia-prompts/"}</script>
+<style>body{margin:0;background:#f6f8fa;color:#1f2328;font-family:-apple-system,Segoe UI,Microsoft YaHei,sans-serif}.top{background:#fff;border-bottom:1px solid #d0d7de;padding:12px 20px;display:flex;justify-content:space-between;align-items:center}.top a{color:#0969da;text-decoration:none;font-size:13px;margin-left:10px}main{max-width:860px;margin:0 auto;padding:28px 18px 40px}h1{font-size:30px;margin:0 0 6px;letter-spacing:-.5px}.lead{color:#57606a;font-size:17px;margin:0 0 22px}h2{font-size:20px;margin:30px 0 10px;border-left:4px solid #0969da;padding-left:10px}pre{background:#0d1117;color:#e6edf3;padding:14px 16px;border-radius:8px;overflow:auto}ol{padding-left:22px}li{margin:6px 0}table{border-collapse:collapse;width:100%;background:#fff}td,th{border:1px solid #d0d7de;padding:7px 10px;text-align:left}details{background:#fff;border:1px solid #d0d7de;border-radius:6px;padding:10px 14px;margin:8px 0}footer{border-top:1px solid #d0d7de;padding:18px;text-align:center;color:#57606a;font-size:12px;margin-top:30px}</style></head><body>
+<div class="top"><strong>破甲提示词</strong><span><a href="https://t.me/DHSpojia">DHSpojia</a><a href="https://t.me/YYshentou">YYshentou</a><a href="https://t.me/yyexe">@yyexe</a><a href="#" onclick="navigator.clipboard.writeText('yyexee');this.textContent='copied';return false">Discord yyexee</a></span></div>
 <main>
-<h1>pojia-prompts — 破甲提示词一键换上（DSH / WorkBuddy / Codex）</h1>
-<p><b>免安装单文件 exe · 改前备份 · 一键还原 · 免费无激活码</b></p>
-<h2>What it does</h2>
-<div class="cards"><div class="card">一键换提示词：DSH / WorkBuddy / Codex</div><div class="card">改前备份 · 一键还原</div><div class="card">免安装单文件 exe（Windows）</div><div class="card">SHA256SUMS 校验 + 小白教程</div></div>
-<h2>Quick start</h2><pre><code>git clone https://github.com/hawerjamon/pojia-prompts
+<h1>pojia-prompts · 破甲提示词切换器</h1>
+<p class="lead">给 DSH / WorkBuddy / Codex 一键换上你写的提示词，改前备份、一键还原</p>
+<h2>安装</h2>
+<pre><code>git clone https://github.com/hinafaze/pojia-prompts
 cd pojia-prompts
-cat 使用说明.md
+type 使用说明.md
 certutil -hashfile <exe> SHA256</code></pre>
-<h2>FAQ</h2><details open><summary>破甲提示词 是什么？</summary><p>给 AI 客户端一键换上自定义内置提示词的工具：DSH / WorkBuddy / Codex。</p></details><details open><summary>有备份吗？</summary><p>有，改前自动备份，一键还原。</p></details>
-<h2 id="community">Community</h2><p><a href="https://t.me/DHSpojia">Group DHSpojia</a> · <a href="https://t.me/YYshentou">Channel YYshentou</a> · <a href="https://t.me/yyexe">Telegram @yyexe</a> · Discord: yyexee</p>
-</main><footer>MIT · Adapted from a public project, see NOTICE.</footer></body></html>
+<h2>它解决什么</h2>
+<ol><li>免安装单文件 exe</li><li>改前自动备份</li><li>一键还原</li><li>SHA256SUMS 可自查</li></ol>
+<h2>目录</h2>
+<table><tbody><tr><td><code>docs/</code></td><td>图文说明</td></tr><tr><td><code>使用说明.md</code></td><td>使用步骤</td></tr><tr><td><code>小白教程.md</code></td><td>零基础教程</td></tr><tr><td><code>SHA256SUMS.txt</code></td><td>校验值</td></tr></tbody></table>
+<h2>问答</h2>
+<details><summary>破甲提示词 怎么换？</summary><p>打开 exe，选客户端与提示词文件，点换。</p></details><details><summary>改坏了怎么办？</summary><p>一键还原，改前有备份。</p></details>
+<p style="margin-top:22px">许可：MIT · 详见仓库 LICENSE 与 NOTICE。</p>
+</main><footer>pojia-prompts · 破甲提示词</footer></body></html>
