@@ -11,7 +11,7 @@
 **免安装单文件 exe · 改前备份 · 一键还原 · 免费无激活码**
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![keyword](https://img.shields.io/badge/keyword-pojia-prompts-7c3aed?style=flat-square)](https://github.com/hinafaze/pojia-prompts)
+[![keyword](https://img.shields.io/badge/keyword-pojia--prompts-7c3aed?style=flat-square)](https://github.com/hinafaze/pojia-prompts)
 
 </div>
 
