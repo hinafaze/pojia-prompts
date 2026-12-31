@@ -1,0 +1,111 @@
+# ── 运行时产物（内含本机路径 / 进程号，不入库）────────────────────
+状态/
+破甲日志.txt
+历史备份/
+
+# ── Python ──────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+
+# ── 构建产物（exe 走 Release 附件分发，不进 git）──────────────────
+dist/
+build/
+dist_*/
+build_*/
+*.exe
+*.spec.bak
+
+# ── 回归测试过程的临时截图 / 报告 ──────────────────────────────────
+_回归测试/_shot_*.png
+_回归测试/_*.json
+
+# ── 本地扫描报告（跑 bandit 的输出）────────────────────────────────
+*.json.bak
+gui-bandit.json
+
+# ── 编辑器 / 系统 ────────────────────────────────────────────────
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# ── 云下发架构私有目录（含服务器凭据/TLS 私钥/管理员令牌，绝不入库）──
+_云端加密/
+
+# ── 客户使用数据（jsonl 日志，涉及他人信息，绝不入库）──────────────
+使用日志/
+
+# ── 本地临时工作区 / 构建日志 ────────────────────────────────────
+_tmp/
+build_log*.txt
+
+# ── UI 重写过程的临时文件（CSS 草稿 / 预览截图 / 已废弃备份）──────────
+_ui_new.css
+_ui_shots/
+rewrite_ui_css.py
+*.bak-ui
+
+# ── 云验证 CA（与服务器端证书同文件；exe 内嵌走 spec datas，仓库不需要）──
+ca.pem
+ca.pem.bak*
+*.log
+
+# ── 2026-10-10 清理：误入库的垃圾（git 目录备份/编译中间产物/旧包/哈希草稿）──
+.git.broken*/
+cython_build/
+*.zip
+sha-old.txt
+pojia-prompts-v8.6-exe.zip
+
+# 本地版本归档（不入库）
+_版本归档/
+破甲GUI.py
+破甲提示词.py
+一键破甲.bat
+*.spec
+
+# ── 2026-11-10 排障临时产物（探针脚本 / 抓包结果 / 快照备份，不入库）────
+_c_*.bin
+_click_*.bin
+_ayirun.bin
+_ads_raw.json
+_ad_single.json
+_ad_local.json
+_*_probe*.py
+_probe_*.py
+_snap_*.py
+_smoke_exe_*.py
+_shot_exe_*.py
+_tmp_c841/
+_tmp_gate/
+_fetch.bin
+_donate_notice.jpg
+README.remote-new.md
+NIGHT-LOG.md
+
+# ── 服务端源码与运维脚本（含后台逻辑，不入公开仓库）─────────────
+_srv/
+
+# ── 服务端运维日志（内部，勿公开）─────────────────────────────
+服务端更新日志.md
+
+# ── 2026-11-11 清理：本地工作产物与内部文档，一律不入公开仓库 ──────────
+_回归测试/
+evidence/
+_ad_coderelay/
+persona.md
+更新日志.md
+修复报告.md
+HANDOFF.md
+release-v8*-body.md
+release.py
+build_exe.py
+fill_hashes.py
+refresh_readme_hashes.py
+launcher.py
+preview.png
+preview-skills.png
+icon.ico
+
+# 内部设计上下文文档，不对外
+.impeccable.md

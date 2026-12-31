@@ -1,0 +1,9 @@
+# 破甲提示词 9.02 发行包校验
+# 更新于 2026-12-30
+# 校验：sha256sum -c SHA256SUMS.txt
+# 或 Windows：Get-FileHash .\Pojia-9.02-portable.exe -Algorithm SHA256
+# 压缩包无解压密码
+
+# ── 发行包 ──
+c53481cdce24646a7ba2a02daa6273be32fa37e6e1bb7f6fe9b1dee66efbcf33  Pojia-9.02-portable.exe
+de1cc4311ce609d60d5bf518754128fd75095895386a30d8ac0a58dd1928f787  破甲提示词9.02 随缘更新.zip
